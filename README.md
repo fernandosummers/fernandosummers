@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Fernando Summers 👋
 
-<!--
-**fernandosummers/fernandosummers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business executive with 20+ years of experience leading digital transformation, SaaS businesses and commercial growth.
 
-Here are some ideas to get you started:
+Currently focused on AI, product strategy and scaling technology companies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+- Artificial Intelligence
+- Voice AI
+- SaaS
+- Market expansion
+- Product & GTM
+- Automation
+
+Always learning and building with AI.
